@@ -1,0 +1,60 @@
+
+html::-webkit-scrollbar {
+  width: 15px;
+}
+html::-webkit-scrollbar-track {
+  background: rgb(252, 252, 252);
+}
+html::-webkit-scrollbar-thumb {
+  background: rgb(139, 139, 139);
+  border: 3px solid rgb(252, 252, 252);
+  border-radius: 8px;
+  background-clip: padding-box;
+}
+html.dark-theme::-webkit-scrollbar-track {
+  background: rgb(44, 44, 44);
+}
+html.dark-theme::-webkit-scrollbar-thumb {
+  background: rgb(159, 159, 159);
+  border-color: rgb(44, 44, 44);
+}
+
+
+.elite-logo-sep {
+  color: var(--ds-gray-300);
+}
+.dark-theme .elite-logo-sep,
+.dark .elite-logo-sep {
+  color: var(--ds-gray-600);
+}
+
+
+.navigation-menu_menuSubLink__jde_U .navigation-menu_icon__xsndA {
+  position: relative;
+}
+.navigation-menu_menuSubLink__jde_U .elite-star-icon {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  opacity: 0;
+  pointer-events: none;
+}
+.navigation-menu_menuSubLink__jde_U:hover .navigation-menu_icons__8b2lC > .navigation-menu_icon__xsndA:first-child > svg:first-of-type {
+  opacity: 0;
+}
+.navigation-menu_menuSubLink__jde_U:hover .elite-star-icon {
+  opacity: 1;
+}
+
+
+html, body {
+  overflow-x: clip;
+}
+
+
+#profile-menu {
+  --context-highlight-background: var(--ds-gray-alpha-100);
+}
+#profile-menu[data-context-sliding-highlight]::before {
+  box-shadow: none;
+}
